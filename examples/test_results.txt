@@ -29,7 +29,7 @@ test_28_csv_formula_protection (test_filesentinel.TestFileSentinel.test_28_csv_f
 test_29_complete_integrity_workflow (test_filesentinel.TestFileSentinel.test_29_complete_integrity_workflow) ... ok
 
 ----------------------------------------------------------------------
-Ran 29 tests in 0.046s
+Ran 29 tests in 0.044s
 
 OK
 

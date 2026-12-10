@@ -1,7 +1,7 @@
 
 # FileSentinel
 # Author: Jennifer Kinsey
-# Version: 0.4.0
+# Version: 1.0.0
 # Description: File Integrity Monitoring and Tamper Detection Tool
 
 import csv
@@ -16,7 +16,7 @@ import time
 from pathlib import Path
 from datetime import datetime, timezone
 
-VERSION = "0.4.0"
+VERSION = "1.0.0"
 AUTHOR = "Jennifer Kinsey"
 
 PROJECT_DIR = Path(__file__).resolve().parent
