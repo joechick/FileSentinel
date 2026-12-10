@@ -1,0 +1,159 @@
+{
+    "tool": "FileSentinel",
+    "version": "0.4.0",
+    "author": "Jennifer Kinsey",
+    "scan_timestamp_utc": "2026-12-10T18:48:13.604331+00:00",
+    "directory": "/workspaces/FileSentinel/test_files",
+    "hash_algorithm": "SHA-256",
+    "baseline": {
+        "filename": "baseline_20261210_183527_486627.json",
+        "created_utc": "2026-12-10T18:35:27.486419+00:00",
+        "version": "0.2.0",
+        "checksum_status": "MISSING",
+        "total_files": 5
+    },
+    "scan_statistics": {
+        "files_scanned": 5,
+        "total_size_bytes": 183,
+        "duration_seconds": 0.0013,
+        "skipped_paths": [],
+        "baseline_skipped_paths": [],
+        "errors": 0
+    },
+    "summary": {
+        "total_records": 6,
+        "total_changes": 4,
+        "status_counts": {
+            "MODIFIED": 1,
+            "DELETED": 1,
+            "NEW": 1,
+            "METADATA CHANGED": 1,
+            "UNCHANGED": 2
+        },
+        "review_priorities": {
+            "HIGH": 2,
+            "MEDIUM": 1,
+            "LOW": 1,
+            "NONE": 2
+        }
+    },
+    "disclaimer": "File integrity findings indicate observed changes, not confirmed malicious activity. Symbolic links and special files are excluded. Baseline checksums detect corruption or changes but do not establish authenticity if both the baseline and checksum are replaced.",
+    "results": [
+        {
+            "relative_path": "config.txt",
+            "status": "MODIFIED",
+            "original": {
+                "relative_path": "config.txt",
+                "size_bytes": 32,
+                "modified_utc": "2026-12-10T18:31:14.024229+00:00",
+                "sha256": "e558fc870701ebf0314c1e6826f49592e0c9ef3bfc6a4a57c57e2ff2eab0a32c"
+            },
+            "current": {
+                "relative_path": "config.txt",
+                "size_bytes": 66,
+                "modified_utc": "2026-12-10T18:42:29.081203+00:00",
+                "sha256": "5726fa193412515f47c55d983993cd96c2cdd8f06eadbc76bada1bf702e1e770"
+            },
+            "assessment": {
+                "priority": "HIGH",
+                "concern": "File contents have changed since baseline creation.",
+                "recommendation": "Verify whether the modification was authorized."
+            }
+        },
+        {
+            "relative_path": "logs/access.log",
+            "status": "UNCHANGED",
+            "original": {
+                "relative_path": "logs/access.log",
+                "size_bytes": 32,
+                "modified_utc": "2026-12-10T18:34:58.225220+00:00",
+                "sha256": "4042655dcacdbdabf43da8bc0b1fe9bebd427ef4ab0038c9c472caecea6ce978"
+            },
+            "current": {
+                "relative_path": "logs/access.log",
+                "size_bytes": 32,
+                "modified_utc": "2026-12-10T18:34:58.225220+00:00",
+                "sha256": "4042655dcacdbdabf43da8bc0b1fe9bebd427ef4ab0038c9c472caecea6ce978"
+            },
+            "assessment": {
+                "priority": "NONE",
+                "concern": "No recorded changes detected.",
+                "recommendation": "No immediate action required."
+            }
+        },
+        {
+            "relative_path": "logs/security.log",
+            "status": "UNCHANGED",
+            "original": {
+                "relative_path": "logs/security.log",
+                "size_bytes": 28,
+                "modified_utc": "2026-12-10T18:35:08.994220+00:00",
+                "sha256": "c78c3172f32e8c6df7c8a5c1929aabe3d2e96d83b477a892b6e4f5f75f5b2795"
+            },
+            "current": {
+                "relative_path": "logs/security.log",
+                "size_bytes": 28,
+                "modified_utc": "2026-12-10T18:35:08.994220+00:00",
+                "sha256": "c78c3172f32e8c6df7c8a5c1929aabe3d2e96d83b477a892b6e4f5f75f5b2795"
+            },
+            "assessment": {
+                "priority": "NONE",
+                "concern": "No recorded changes detected.",
+                "recommendation": "No immediate action required."
+            }
+        },
+        {
+            "relative_path": "security.txt",
+            "status": "METADATA CHANGED",
+            "original": {
+                "relative_path": "security.txt",
+                "size_bytes": 30,
+                "modified_utc": "2026-12-10T18:31:47.910227+00:00",
+                "sha256": "02695e453a100bf09eb9dc1ab180e51f3143d7b55ce167507e17a4fe5c1d4f71"
+            },
+            "current": {
+                "relative_path": "security.txt",
+                "size_bytes": 30,
+                "modified_utc": "2026-12-10T18:42:51.650202+00:00",
+                "sha256": "02695e453a100bf09eb9dc1ab180e51f3143d7b55ce167507e17a4fe5c1d4f71"
+            },
+            "assessment": {
+                "priority": "LOW",
+                "concern": "File timestamp changed but contents remain identical.",
+                "recommendation": "Review whether the metadata change was expected."
+            }
+        },
+        {
+            "relative_path": "unknown.txt",
+            "status": "NEW",
+            "original": null,
+            "current": {
+                "relative_path": "unknown.txt",
+                "size_bytes": 27,
+                "modified_utc": "2026-12-10T18:42:44.421202+00:00",
+                "sha256": "16c2b47b604a5bdbb5d3161b79a1dfe25b8552c175410a8eca0c4835e06eed00"
+            },
+            "assessment": {
+                "priority": "MEDIUM",
+                "concern": "A new file was discovered.",
+                "recommendation": "Verify the origin and purpose of the file."
+            }
+        },
+        {
+            "relative_path": "users.txt",
+            "status": "DELETED",
+            "original": {
+                "relative_path": "users.txt",
+                "size_bytes": 28,
+                "modified_utc": "2026-12-10T18:31:31.536228+00:00",
+                "sha256": "edf138e320a2227eb28049181b3c51827b5bb1f3ffc45af8d8c9fe87b0e96b80"
+            },
+            "current": null,
+            "assessment": {
+                "priority": "HIGH",
+                "concern": "A previously recorded file is missing.",
+                "recommendation": "Investigate the removal and restore if necessary."
+            }
+        }
+    ]
+}

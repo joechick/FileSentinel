@@ -1,0 +1,165 @@
+test_01_known_sha256_hash (test_filesentinel.TestFileSentinel.test_01_known_sha256_hash) ... ok
+test_02_empty_file_hash (test_filesentinel.TestFileSentinel.test_02_empty_file_hash) ... ok
+test_03_hash_changes_with_content (test_filesentinel.TestFileSentinel.test_03_hash_changes_with_content) ... ok
+test_04_large_file_hash (test_filesentinel.TestFileSentinel.test_04_large_file_hash) ... ok
+test_05_file_metadata (test_filesentinel.TestFileSentinel.test_05_file_metadata) ... ok
+test_06_recursive_file_discovery (test_filesentinel.TestFileSentinel.test_06_recursive_file_discovery) ... ok
+test_07_empty_directory (test_filesentinel.TestFileSentinel.test_07_empty_directory) ... ok
+test_08_symbolic_link_exclusion (test_filesentinel.TestFileSentinel.test_08_symbolic_link_exclusion) ... ok
+test_09_directory_symlink_exclusion (test_filesentinel.TestFileSentinel.test_09_directory_symlink_exclusion) ... ok
+test_10_baseline_creation (test_filesentinel.TestFileSentinel.test_10_baseline_creation) ... ok
+test_11_baseline_save_and_load (test_filesentinel.TestFileSentinel.test_11_baseline_save_and_load) ... ok
+test_12_checksum_file_creation (test_filesentinel.TestFileSentinel.test_12_checksum_file_creation) ... ok
+test_13_valid_baseline_checksum (test_filesentinel.TestFileSentinel.test_13_valid_baseline_checksum) ... ok
+test_14_modified_baseline_detection (test_filesentinel.TestFileSentinel.test_14_modified_baseline_detection) ... ok
+test_15_missing_checksum_detection (test_filesentinel.TestFileSentinel.test_15_missing_checksum_detection) ... ok
+test_16_invalid_checksum_detection (test_filesentinel.TestFileSentinel.test_16_invalid_checksum_detection) ... ok
+test_17_invalid_baseline_structure (test_filesentinel.TestFileSentinel.test_17_invalid_baseline_structure) ... ok
+test_18_invalid_baseline_file_count (test_filesentinel.TestFileSentinel.test_18_invalid_baseline_file_count) ... ok
+test_19_invalid_baseline_hash (test_filesentinel.TestFileSentinel.test_19_invalid_baseline_hash) ... ok
+test_20_unchanged_file_detection (test_filesentinel.TestFileSentinel.test_20_unchanged_file_detection) ... ok
+test_21_modified_file_detection (test_filesentinel.TestFileSentinel.test_21_modified_file_detection) ... ok
+test_22_deleted_file_detection (test_filesentinel.TestFileSentinel.test_22_deleted_file_detection) ... ok
+test_23_new_file_detection (test_filesentinel.TestFileSentinel.test_23_new_file_detection) ... ok
+test_24_metadata_change_detection (test_filesentinel.TestFileSentinel.test_24_metadata_change_detection) ... ok
+test_25_report_summary (test_filesentinel.TestFileSentinel.test_25_report_summary) ... ok
+test_26_json_report_export (test_filesentinel.TestFileSentinel.test_26_json_report_export) ... ok
+test_27_csv_report_export (test_filesentinel.TestFileSentinel.test_27_csv_report_export) ... ok
+test_28_csv_formula_protection (test_filesentinel.TestFileSentinel.test_28_csv_formula_protection) ... ok
+test_29_complete_integrity_workflow (test_filesentinel.TestFileSentinel.test_29_complete_integrity_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.046s
+
+OK
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+[HASHED] logs/access.log
+[HASHED] logs/security/alert.log
+
+[INFO] Scanning directory...
+
+
+[INFO] Scanning directory...
+
+[SKIPPED] link.txt
+[HASHED] original.txt
+
+[INFO] Scanning directory...
+
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+
+[INFO] Scanning directory...
+
+[HASHED] original.txt
+
+[INFO] Scanning directory...
+
+[HASHED] new.txt
+[HASHED] original.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] config.txt
+
+[INFO] Scanning directory...
+
+[HASHED] deleted.txt
+[HASHED] metadata.txt
+[HASHED] modified.txt
+[HASHED] unchanged.txt
+
+[INFO] Scanning directory...
+
+[HASHED] metadata.txt
+[HASHED] modified.txt
+[HASHED] new.txt
+[HASHED] unchanged.txt
